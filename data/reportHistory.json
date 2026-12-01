@@ -2,6 +2,48 @@
   {
     "generalInfo": {
       "supplier": "DCL",
+      "po": "R49372A3904",
+      "style": "341279-SS27",
+      "date": "2026-12-01T07:43:03.708Z",
+      "ngayNhap": "2026-11-30",
+      "ngayKiem": "2026-12-01",
+      "inspector": "Nguyễn Văn Đông",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-12-01"
+    },
+    "items": [
+      {
+        "khach": "DCL",
+        "maHang": "341279-SS27",
+        "po": "R49372A3904",
+        "loai": "TAPE 15MM",
+        "mau": "N06A GREY",
+        "tsSize": "15MM",
+        "donVi": "M",
+        "slNhap": "602.0",
+        "ngay": "30/11",
+        "ngayNhap": "2026-11-30",
+        "ngayKiem": "2026-12-01",
+        "aqlSampleSize": "60",
+        "acceptedAql": "60",
+        "defectAql": "0",
+        "resultAql": "PASS",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": ""
+      }
+    ],
+    "id": 1786
+  },
+  {
+    "generalInfo": {
+      "supplier": "DCL",
       "po": "R49372A3890",
       "style": "111415-SS27",
       "date": "2026-11-30T03:25:58.175Z",
