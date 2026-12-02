@@ -2,6 +2,48 @@
   {
     "generalInfo": {
       "supplier": "DCL",
+      "po": "R49372A3946",
+      "style": "341410-SS27",
+      "date": "2026-12-02T01:27:53.744Z",
+      "ngayNhap": "2026-11-30",
+      "ngayKiem": "2026-12-03",
+      "inspector": "Nguyễn Văn Đông",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-12-03"
+    },
+    "items": [
+      {
+        "khach": "DCL",
+        "maHang": "341410-SS27",
+        "po": "R49372A3946",
+        "loai": "Trang trí dây kéo",
+        "mau": "H12B PINK",
+        "tsSize": "",
+        "donVi": "PCS",
+        "slNhap": "20000.0",
+        "ngay": null,
+        "ngayNhap": "2026-11-30",
+        "ngayKiem": "2026-12-03",
+        "aqlSampleSize": "125",
+        "acceptedAql": "0",
+        "defectAql": "125",
+        "resultAql": "FAIL",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": "MÀU KHÁC MẪU"
+      }
+    ],
+    "id": 1792
+  },
+  {
+    "generalInfo": {
+      "supplier": "DCL",
       "po": "R4937A4059",
       "style": "339725-SS27",
       "date": "2026-12-01T07:47:11.531Z",
