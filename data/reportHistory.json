@@ -2,6 +2,48 @@
   {
     "generalInfo": {
       "supplier": "DCL",
+      "po": "R49372A4048",
+      "style": "336852-SS27",
+      "date": "2026-12-02T08:10:37.636Z",
+      "ngayNhap": "2026-12-01",
+      "ngayKiem": "2026-12-02",
+      "inspector": "Ngô Thị Lý",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-12-02"
+    },
+    "items": [
+      {
+        "khach": "DCL",
+        "maHang": "336852-SS27",
+        "po": "R49372A4048",
+        "loai": "DÂY TREO THẺ",
+        "mau": "",
+        "tsSize": "",
+        "donVi": "PCS",
+        "slNhap": "7750.0",
+        "ngay": "01/12",
+        "ngayNhap": "2026-12-01",
+        "ngayKiem": "2026-12-02",
+        "aqlSampleSize": "80",
+        "acceptedAql": "80",
+        "defectAql": "0",
+        "resultAql": "PASS",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": ""
+      }
+    ],
+    "id": 1803
+  },
+  {
+    "generalInfo": {
+      "supplier": "DCL",
       "po": "R49372A4000",
       "style": "309933-SS27",
       "date": "2026-12-02T08:09:43.876Z",
