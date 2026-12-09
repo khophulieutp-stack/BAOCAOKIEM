@@ -2,6 +2,48 @@
   {
     "generalInfo": {
       "supplier": "DCL",
+      "po": "R49372A4006",
+      "style": "309934-SS27",
+      "date": "2026-12-09T10:36:59.246Z",
+      "ngayNhap": "2026-12-08",
+      "ngayKiem": "2026-12-09",
+      "inspector": "Nguyễn Văn Đông",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-12-09"
+    },
+    "items": [
+      {
+        "khach": "DCL",
+        "maHang": "309934-SS27",
+        "po": "R49372A4006",
+        "loai": "DÂY LUỒN 10M",
+        "mau": "G17C BLUE",
+        "tsSize": "10MM",
+        "donVi": "M",
+        "slNhap": "611.0",
+        "ngay": "08/12",
+        "ngayNhap": "2026-12-08",
+        "ngayKiem": "2026-12-09",
+        "aqlSampleSize": "61",
+        "acceptedAql": "61",
+        "defectAql": "0",
+        "resultAql": "PASS",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": ""
+      }
+    ],
+    "id": 1880
+  },
+  {
+    "generalInfo": {
+      "supplier": "DCL",
       "po": "R49372A4031",
       "style": "309934-SS27",
       "date": "2026-12-09T10:35:37.590Z",
