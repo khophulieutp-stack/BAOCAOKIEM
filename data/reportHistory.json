@@ -4,6 +4,48 @@
       "supplier": "HM",
       "po": "306K",
       "style": "RON S5",
+      "date": "2026-12-09T03:31:07.690Z",
+      "ngayNhap": "2026-12-07",
+      "ngayKiem": "2026-12-09",
+      "inspector": "Nguyễn Văn Đông",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-12-09"
+    },
+    "items": [
+      {
+        "khach": "HM",
+        "maHang": "RON S5",
+        "po": "306K",
+        "loai": "nút 20L",
+        "mau": "-",
+        "tsSize": "20L",
+        "donVi": "PCS",
+        "slNhap": "139195.0",
+        "ngay": null,
+        "ngayNhap": "2026-12-07",
+        "ngayKiem": "2026-12-09",
+        "aqlSampleSize": "200",
+        "acceptedAql": "200",
+        "defectAql": "0",
+        "resultAql": "PASS",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": ""
+      }
+    ],
+    "id": 1863
+  },
+  {
+    "generalInfo": {
+      "supplier": "HM",
+      "po": "306K",
+      "style": "RON S5",
       "date": "2026-12-09T03:30:55.754Z",
       "ngayNhap": "2026-12-07",
       "ngayKiem": "2026-12-09",
