@@ -2,6 +2,48 @@
   {
     "generalInfo": {
       "supplier": "HM",
+      "po": "306K",
+      "style": "WIN",
+      "date": "2026-12-09T03:40:26.753Z",
+      "ngayNhap": "2026-12-07",
+      "ngayKiem": "2026-12-09",
+      "inspector": "Nguyễn Văn Đông",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-12-09"
+    },
+    "items": [
+      {
+        "khach": "HM",
+        "maHang": "WIN",
+        "po": "306K",
+        "loai": "Nút nhựa",
+        "mau": "20L",
+        "tsSize": "",
+        "donVi": "PCS",
+        "slNhap": "35774.0",
+        "ngay": null,
+        "ngayNhap": "2026-12-07",
+        "ngayKiem": "2026-12-09",
+        "aqlSampleSize": "200",
+        "acceptedAql": "200",
+        "defectAql": "0",
+        "resultAql": "PASS",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": ""
+      }
+    ],
+    "id": 1874
+  },
+  {
+    "generalInfo": {
+      "supplier": "HM",
       "po": "331K",
       "style": "WIN",
       "date": "2026-12-09T03:40:06.074Z",
