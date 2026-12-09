@@ -2,6 +2,48 @@
   {
     "generalInfo": {
       "supplier": "DCL",
+      "po": "R49372A3905",
+      "style": "341279-SS27",
+      "date": "2026-12-09T02:54:54.180Z",
+      "ngayNhap": "2026-11-05",
+      "ngayKiem": "2026-11-05",
+      "inspector": "Nguyễn Văn Đông",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-11-05"
+    },
+    "items": [
+      {
+        "khach": "DCL",
+        "maHang": "341279-SS27",
+        "po": "R49372A3905",
+        "loai": "THUN VIỀN 16M",
+        "mau": "C07A ORANGE",
+        "tsSize": "16MM",
+        "donVi": "M",
+        "slNhap": "562.0",
+        "ngay": "05/11",
+        "ngayNhap": "2026-11-05",
+        "ngayKiem": "2026-11-05",
+        "aqlSampleSize": "56",
+        "acceptedAql": "56",
+        "defectAql": "0",
+        "resultAql": "PASS",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": ""
+      }
+    ],
+    "id": 1844
+  },
+  {
+    "generalInfo": {
+      "supplier": "DCL",
       "po": "R49372A3886",
       "style": "339725-SS27",
       "date": "2026-12-09T02:54:02.485Z",
