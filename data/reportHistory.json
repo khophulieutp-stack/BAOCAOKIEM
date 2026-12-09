@@ -2,6 +2,48 @@
   {
     "generalInfo": {
       "supplier": "FAM",
+      "po": "KT 5.12",
+      "style": "GP016570",
+      "date": "2026-12-09T03:43:20.409Z",
+      "ngayNhap": "2026-12-05",
+      "ngayKiem": "2026-12-07",
+      "inspector": "Nguyễn Văn Đông",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-12-07"
+    },
+    "items": [
+      {
+        "khach": "FAM",
+        "maHang": "GP016570",
+        "po": "KT 5.12",
+        "loai": "K22804",
+        "mau": "YELLOW (MAIZE)",
+        "tsSize": "",
+        "donVi": "CUỘN",
+        "slNhap": "900.0",
+        "ngay": null,
+        "ngayNhap": "2026-12-05",
+        "ngayKiem": "2026-12-07",
+        "aqlSampleSize": "32",
+        "acceptedAql": "32",
+        "defectAql": "0",
+        "resultAql": "PASS",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": ""
+      }
+    ],
+    "id": 1876
+  },
+  {
+    "generalInfo": {
+      "supplier": "FAM",
       "po": "KT 8.12",
       "style": "GP016570",
       "date": "2026-12-09T03:42:08.697Z",
