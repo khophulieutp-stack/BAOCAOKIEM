@@ -4,6 +4,48 @@
       "supplier": "DCL",
       "po": "R49372A4054",
       "style": "341279-SS27",
+      "date": "2026-12-15T01:34:22.602Z",
+      "ngayNhap": "2026-12-12",
+      "ngayKiem": "2026-12-14",
+      "inspector": "Nguyễn Văn Đông",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-12-14"
+    },
+    "items": [
+      {
+        "khach": "DCL",
+        "maHang": "341279-SS27",
+        "po": "R49372A4054",
+        "loai": "DÂY KÉO PAGET",
+        "mau": "VL621",
+        "tsSize": "12 CM",
+        "donVi": "PCS",
+        "slNhap": "2500.0",
+        "ngay": "12/12",
+        "ngayNhap": "2026-12-12",
+        "ngayKiem": "2026-12-14",
+        "aqlSampleSize": "50",
+        "acceptedAql": "50",
+        "defectAql": "0",
+        "resultAql": "PASS",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": ""
+      }
+    ],
+    "id": 1933
+  },
+  {
+    "generalInfo": {
+      "supplier": "DCL",
+      "po": "R49372A4054",
+      "style": "341279-SS27",
       "date": "2026-12-15T01:34:09.554Z",
       "ngayNhap": "2026-12-12",
       "ngayKiem": "2026-12-14",
