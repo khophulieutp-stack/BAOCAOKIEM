@@ -4,6 +4,48 @@
       "supplier": "DCL",
       "po": "R49372A3947",
       "style": "341410-SS27",
+      "date": "2026-12-22T02:49:22.250Z",
+      "ngayNhap": "2026-12-19",
+      "ngayKiem": "2026-12-22",
+      "inspector": "Nguyễn Văn Đông",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-12-22"
+    },
+    "items": [
+      {
+        "khach": "DCL",
+        "maHang": "341410-SS27",
+        "po": "R49372A3947",
+        "loai": "THUN 40MM",
+        "mau": "NO DYE",
+        "tsSize": "40MM",
+        "donVi": "M",
+        "slNhap": "1342.0",
+        "ngay": "19/12",
+        "ngayNhap": "2026-12-19",
+        "ngayKiem": "2026-12-22",
+        "aqlSampleSize": "134",
+        "acceptedAql": "134",
+        "defectAql": "0",
+        "resultAql": "PASS",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": ""
+      }
+    ],
+    "id": 1945
+  },
+  {
+    "generalInfo": {
+      "supplier": "DCL",
+      "po": "R49372A3947",
+      "style": "341410-SS27",
       "date": "2026-12-22T02:49:10.151Z",
       "ngayNhap": "2026-12-19",
       "ngayKiem": "2026-12-22",
