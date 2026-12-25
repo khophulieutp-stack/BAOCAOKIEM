@@ -2,6 +2,48 @@
   {
     "generalInfo": {
       "supplier": "FAM",
+      "po": "PKD12K",
+      "style": "GP016432",
+      "date": "2026-12-25T01:34:10.161Z",
+      "ngayNhap": "2026-12-09",
+      "ngayKiem": "2026-12-14",
+      "inspector": "Ngô Thị Lý",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-12-14"
+    },
+    "items": [
+      {
+        "khach": "FAM",
+        "maHang": "GP016432",
+        "po": "PKD12K",
+        "loai": "Thẻ bài call out GAP",
+        "mau": "PINK/BROWN/WHIT",
+        "tsSize": "ALL SIZE",
+        "donVi": "PCS",
+        "slNhap": "61200.0",
+        "ngay": null,
+        "ngayNhap": "2026-12-09",
+        "ngayKiem": "2026-12-14",
+        "aqlSampleSize": "200",
+        "acceptedAql": "200",
+        "defectAql": "0",
+        "resultAql": "PASS",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": ""
+      }
+    ],
+    "id": 2024
+  },
+  {
+    "generalInfo": {
+      "supplier": "FAM",
       "po": "PKD6K",
       "style": "GP016570",
       "date": "2026-12-24T09:48:56.343Z",
