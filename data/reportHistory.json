@@ -2,6 +2,48 @@
   {
     "generalInfo": {
       "supplier": "DCL",
+      "po": "R49372A3976",
+      "style": "351265-SS27",
+      "date": "2026-12-28T09:23:58.872Z",
+      "ngayNhap": "2026-12-24",
+      "ngayKiem": "2026-12-25",
+      "inspector": "Nguyễn Văn Đông",
+      "daDuyet": true,
+      "nguoiDuyet": "Lê Đức Văn",
+      "ngayDuyet": "2026-12-25"
+    },
+    "items": [
+      {
+        "khach": "DCL",
+        "maHang": "351265-SS27",
+        "po": "R49372A3976",
+        "loai": "NÚT 4TP 19MM",
+        "mau": "BLACK SILVER",
+        "tsSize": "19MM",
+        "donVi": "SET",
+        "slNhap": "507.0",
+        "ngay": "24/12",
+        "ngayNhap": "2026-12-24",
+        "ngayKiem": "2026-12-25",
+        "aqlSampleSize": "32",
+        "acceptedAql": "32",
+        "defectAql": "0",
+        "resultAql": "PASS",
+        "qtyExceed": "0",
+        "qtyShort": "0",
+        "metalSampleSize": "",
+        "acceptedMetal": "",
+        "defectMetal": "",
+        "resultMetal": "",
+        "resultSample": "",
+        "remark": ""
+      }
+    ],
+    "id": 2046
+  },
+  {
+    "generalInfo": {
+      "supplier": "DCL",
       "po": "R49372A4149",
       "style": "341279-SS27",
       "date": "2026-12-28T09:22:55.688Z",
